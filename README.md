@@ -10,6 +10,7 @@
 2. [多账号管理选多台电脑、虚拟机、云手机还是指纹浏览器？算完这笔账就明白了](docs/02-vm-cloudphone-vs-fingerprint-browser.md)
 3. [手机上能用指纹浏览器吗？实测在手机上管多个店铺和自媒体号](docs/03-mobile-fingerprint-browser-guide.md)
 4. [换电脑或手机办公怎么迁移指纹浏览器环境？电脑端与手机端云同步、导出导入及 Cookie 迁移指南](docs/04-cross-platform-sync-and-cookie-migration.md)
+5. [多人合管店铺与品牌号怎么共享环境不串号？电脑端与手机端团队协作实战教程](docs/05-team-shared-environments-and-cross-platform-collab.md)
 
 ## 演示环境说明
 
@@ -17,6 +18,6 @@
 
 ## 后续更新计划
 
-- 团队共享环境与共用标签协作实践
 - 单环境代理配置与出口 IP / 时区核对清单
+- 多账号分组、状态筛选与窗口快速定位实践
 - 手机端多账号卡片切换与移动应急指南
