@@ -12,6 +12,7 @@
 4. [换电脑或手机办公怎么迁移指纹浏览器环境？电脑端与手机端云同步、导出导入及 Cookie 迁移指南](docs/04-cross-platform-sync-and-cookie-migration.md)
 5. [多人合管店铺与品牌号怎么共享环境不串号？电脑端与手机端团队协作实战教程](docs/05-team-shared-environments-and-cross-platform-collab.md)
 6. [单环境怎么配独立代理与核对出口 IP？电脑端与手机端防串线实战指南](docs/06-single-env-proxy-and-exit-ip-checklist.md)
+7. [多账号分组、状态筛选与跨端快速定位怎么设置？电脑端与手机端高效切窗实战指南](docs/07-multi-env-grouping-and-cross-platform-locate.md)
 
 ## 演示环境说明
 
@@ -19,6 +20,6 @@
 
 ## 后续更新计划
 
-- 多账号分组、状态筛选与窗口快速定位实践
 - 加密环境密码锁与公用电脑防护设置
 - 内置 UserScript 脚本管理与店铺巡查边界
+- 多环境异常排查与跨端快捷入口整理
