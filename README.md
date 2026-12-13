@@ -14,6 +14,7 @@
 6. [单环境怎么配独立代理与核对出口 IP？电脑端与手机端防串线实战指南](docs/06-single-env-proxy-and-exit-ip-checklist.md)
 7. [多账号分组、状态筛选与跨端快速定位怎么设置？电脑端与手机端高效切窗实战指南](docs/07-multi-env-grouping-and-cross-platform-locate.md)
 8. [加密环境密码锁与公用电脑防护怎么设置？电脑端与手机端实操教程](docs/08-encrypted-environment-password-lock-and-privacy-setup.md)
+9. [内置 UserScript 脚本怎么安装管理？电脑端与手机端店铺巡查及运行边界跨端教程](docs/09-userscript-management-and-patrol-boundaries.md)
 
 ## 演示环境说明
 
@@ -21,6 +22,6 @@
 
 ## 后续更新计划
 
-- 内置 UserScript 脚本管理与店铺巡查边界
 - 设备身份参数（分辨率、DPR、UA 与时区）微调与网站兼容排查
 - 多环境异常排查与跨端快捷入口整理
+- 站点权限、密码管理与浏览数据精细化清理边界
