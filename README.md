@@ -17,6 +17,7 @@
 9. [内置 UserScript 脚本怎么安装管理？电脑端与手机端店铺巡查及运行边界跨端教程](docs/09-userscript-management-and-patrol-boundaries.md)
 10. [设备身份参数怎么调才不和网站冲突？分辨率、DPR、UA 与时区跨端配置指南](docs/10-device-identity-and-compatibility-troubleshooting.md)
 11. [网页打不开、排版错乱怎么排查？多环境对照排障与电脑/手机跨端快捷入口设置教程](docs/11-multi-env-troubleshooting-and-quick-shortcuts.md)
+12. [站点权限、密码管理与清除浏览数据怎么区分？电脑端与手机端精细化清理指南](docs/12-site-permissions-password-and-data-cleanup-boundaries.md)
 
 ## 演示环境说明
 
@@ -24,6 +25,6 @@
 
 ## 后续更新计划
 
-- 网页工具进阶使用：图片批量提取、视频嗅探与下载管理实用指南
-- 站点权限、密码管理与浏览数据精细化清理边界
-- 跨端收藏同步、标签页快捷操作与下载管理实用指南
+- 网页工具进阶使用：图片批量提取、视频嗅探与下载管理跨端实用指南
+- 跨端收藏同步、历史记录找回与标签页快捷操作实用指南
+- 新手首次安装与创建第一个独立浏览环境全流程自检清单
